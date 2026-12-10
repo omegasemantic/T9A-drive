@@ -13,6 +13,7 @@ SWITCH_SERVICES = {
     'mail': 't9amail-web.service',
     'map': 't9amap-web.service',
     'drive': 't9adrive-web.service',
+    'claude': 't9aclaude-web.service',
 }
 
 
